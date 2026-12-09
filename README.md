@@ -2,15 +2,17 @@
 
 覆盖军事基地和营地、机场、城镇、村庄及地堡等指定物资点。野外零散小屋沿用原版遭遇配置。
 
+> v1.0.1 修正了 SCUM 1.3.6 进档时触发的 NPC 资产格式错误和尸潮预设引用错误。使用下方修正版前请先移走 v1.0.0 的 PAK。
+
 ## 下载
 
 每个 ZIP 含一个中文文件名的 PAK。按刷新规则和丧尸数量挑选一个版本。
 
 | 刷新规则 | 原版丧尸数量 ×1 | 丧尸数量 ×2 |
 |---|---|---|
-| 击杀后 30 分钟 | [下载 ZIP](https://github.com/shisanliuli/scum-poi-respawn/releases/download/v1.0.0/scum-poi-respawn-1x-30m.zip) | [下载 ZIP](https://github.com/shisanliuli/scum-poi-respawn/releases/download/v1.0.0/scum-poi-respawn-2x-30m.zip) |
-| 击杀后 60 分钟 | [下载 ZIP](https://github.com/shisanliuli/scum-poi-respawn/releases/download/v1.0.0/scum-poi-respawn-1x-60m.zip) | [下载 ZIP](https://github.com/shisanliuli/scum-poi-respawn/releases/download/v1.0.0/scum-poi-respawn-2x-60m.zip) |
-| 离场 15 分钟 | [下载 ZIP](https://github.com/shisanliuli/scum-poi-respawn/releases/download/v1.0.0/scum-poi-respawn-1x-leave15m.zip) | [下载 ZIP](https://github.com/shisanliuli/scum-poi-respawn/releases/download/v1.0.0/scum-poi-respawn-2x-leave15m.zip) |
+| 击杀后 30 分钟 | [下载 ZIP](https://github.com/shisanliuli/scum-poi-respawn/releases/download/v1.0.1/scum-poi-respawn-1x-30m.zip) | [下载 ZIP](https://github.com/shisanliuli/scum-poi-respawn/releases/download/v1.0.1/scum-poi-respawn-2x-30m.zip) |
+| 击杀后 60 分钟 | [下载 ZIP](https://github.com/shisanliuli/scum-poi-respawn/releases/download/v1.0.1/scum-poi-respawn-1x-60m.zip) | [下载 ZIP](https://github.com/shisanliuli/scum-poi-respawn/releases/download/v1.0.1/scum-poi-respawn-2x-60m.zip) |
+| 离场 15 分钟 | [下载 ZIP](https://github.com/shisanliuli/scum-poi-respawn/releases/download/v1.0.1/scum-poi-respawn-1x-leave15m.zip) | [下载 ZIP](https://github.com/shisanliuli/scum-poi-respawn/releases/download/v1.0.1/scum-poi-respawn-2x-leave15m.zip) |
 
 ## 安装
 
