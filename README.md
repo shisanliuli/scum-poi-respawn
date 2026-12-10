@@ -25,5 +25,5 @@
 - 丧尸和 NPC 可在室内外生成。进入物资点遭遇范围后，模组配置让游戏尽快检查生成条件。出生距离设为 20–100 米，视线检查距离 80 米，并保留各资产原版出生点类型与备用出生配置。游戏可能分批生成，墙后符合条件的地图出生点仍可能被选中。
 - 30 和 60 分钟按角色被击杀后的补刷延时配置，实际计时受服务器的 `scum.EncounterCharacterRespawnTimeMultiplier` 影响。游戏内昼夜流速与这项设置分开。
 - 离场版的 900 秒从游戏将遭遇转入虚拟化时开始。计时结束后，游戏仍按出生条件和调度生成。
-- 尸潮基础数量、分组数量或触发倍率若有任一设为 0，服务器会抑制尸潮。需把 `scum.EncounterHordeBaseCharacterAmountMultiplier`、`scum.EncounterHordeGroupBaseCharacterAmountMultiplier` 和 `scum.EncounterHordeActivationChanceMultiplier` 设为大于 0。
+- 尸潮基础数量、分组数量或触发倍率若有任一设为 0，服务器会抑制尸潮。需把 `scum.EncounterHordeBaseCharacterAmountMultiplier`、`scum.EncounterHordeGroupBaseCharacterAmountMultiplier` 和 `scum.EncounterHordeActivationChanceMultiplier` 设为大于 0。 尸潮出生距离还会受 `scum.EncounterHordeSpawnDistanceMultiplier` 缩放。为使尸潮在物资点附近生成，建议设为 1。
 - v1.0.2 的 PAK 与 ZIP 已校验，当前游戏会话尚未重启，游戏内刷新待重测。
